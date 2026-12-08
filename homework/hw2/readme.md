@@ -17,7 +17,7 @@ docker build --build-arg APP_VERSION=hw2 -t hw2-hello:v1 homework/hw2/app
 Образ собран. Логи: [тесты](evidence/tests.log), [сборка](evidence/build.log).
 
 Workflow `.github/workflows/ci.yml` запускает тесты и сборку на push и pull_request.
-Результат GitHub Actions пока не получен.
+[GitHub Actions](https://github.com/yourjulno/SRE_course/actions/runs/48092786517): тесты и сборка прошли.
 
 ## Проверка в Kubernetes
 
