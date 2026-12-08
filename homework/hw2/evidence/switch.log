@@ -1,0 +1,19 @@
+GET /message
+{"message": "hello"}
+GET /feature
+{"new-greeting": false}
+GET /admin/feature?enabled=true
+{"new-greeting": true}
+GET /message
+{"message": "Hello, friend!"}
+GET /feature
+{"new-greeting": true}
+GET /admin/feature?enabled=false
+{"new-greeting": false}
+GET /message
+{"message": "hello"}
+GET /feature
+{"new-greeting": false}
+before: pod=hello-hw2-7f858f9885-pjmcv uid=1e082c45-769e-4635-900b-290833c926d5 restarts=0 container=containerd://3c2d331f5152cdc0d2dc806548dd489cc1da2615020677d6f9c3ee2966910d0e
+after: pod=hello-hw2-7f858f9885-pjmcv uid=1e082c45-769e-4635-900b-290833c926d5 restarts=0 container=containerd://3c2d331f5152cdc0d2dc806548dd489cc1da2615020677d6f9c3ee2966910d0e
+OK: responses changed, Pod UID and container status stayed the same.

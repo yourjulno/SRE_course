@@ -1,0 +1,25 @@
+test_default_disabled (test_server.FeatureTest.test_default_disabled) ... 2026-12-08T15:17:22 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+2026-12-08T15:17:22 127.0.0.1 "GET /message HTTP/1.1" 200 -
+ok
+test_invalid_value_does_not_change_flag (test_server.FeatureTest.test_invalid_value_does_not_change_flag) ... 2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled=true HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature HTTP/1.1" 400 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled= HTTP/1.1" 400 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled=yes HTTP/1.1" 400 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled=true&enabled=false HTTP/1.1" 400 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+ok
+test_switch_on_and_off (test_server.FeatureTest.test_switch_on_and_off) ... 2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled=true HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /message HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /admin/feature?enabled=false HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /message HTTP/1.1" 200 -
+2026-12-08T15:17:23 127.0.0.1 "GET /feature HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.631s
+
+OK

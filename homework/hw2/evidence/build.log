@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 278B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 0.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 3.65kB done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+#5 resolve docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89 done
+#5 CACHED
+
+#6 [2/4] RUN test -n "hw2"
+#6 DONE 0.2s
+
+#7 [3/4] WORKDIR /app
+#7 DONE 0.0s
+
+#8 [4/4] COPY server.py .
+#8 DONE 0.0s
+
+#9 exporting to image
+#9 exporting layers 0.0s done
+#9 exporting manifest sha256:3d564c88a4e882be4ef38e1815bdf84c0097ce6173a4c6f5a0c89f34d35e19b4 done
+#9 exporting config sha256:8d1199f66d436c8ee54a3f2a5c77da02868ead65c7b19fdf733032e7118cc788 done
+#9 exporting attestation manifest sha256:d9f6d9a2e408aabb653ad658b64803d1d5011263701cd26443cab07cf215aaca done
+#9 exporting manifest list sha256:a097d6dd3dbcf605160ab84b4d8767e292f8b5f3cfac52b0ca766e94d9731458 done
+#9 naming to docker.io/library/hw2-hello:v1 done
+#9 unpacking to docker.io/library/hw2-hello:v1 0.0s done
+#9 DONE 0.1s

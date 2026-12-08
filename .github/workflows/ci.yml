@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run tests
+        run: python -m unittest discover -s homework/hw2/app -v
+      - name: Build Docker image
+        run: docker build --build-arg APP_VERSION=hw2 -t hw2-hello:v1 homework/hw2/app
